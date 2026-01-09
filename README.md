@@ -1,12 +1,88 @@
-# React + Vite
+# 🚀 LearnSphere Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Empowering Rapid, Quality Learning Experiences Everywhere**
 
-Currently, two official plugins are available:
+LearnSphere Frontend is a modern, scalable React-based frontend architecture designed for building feature-rich educational platforms. It emphasizes performance, modularity, and clean code practices, making it ideal for real-world Learning Management Systems (LMS).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📌 Table of Contents
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Usage](#usage)
+- [Testing](#testing)
+- [Project Structure](#project-structure)
+- [Future Enhancements](#future-enhancements)
+- [Author](#author)
+
+---
+
+## 📖 Overview
+
+LearnSphere Frontend is a React + Vite based frontend scaffold optimized for building scalable educational platforms. It supports multiple user roles such as **Admin, Instructor, and Student** with secure routing and modular UI components.
+
+The project is designed to help developers quickly build, extend, and maintain a professional LMS frontend with best practices.
+
+---
+
+## ✨ Key Features
+
+- ⚡ **Fast Build & Hot Module Replacement**  
+  Powered by Vite for ultra-fast builds and smooth development experience.
+
+- 🔐 **Secure Role-Based Routing**  
+  Separate protected routes for Admin, Instructor, and Student dashboards.
+
+- 🧩 **Modular UI Components**  
+  Reusable layouts, dashboards, and navigation components.
+
+- 🗂 **Centralized State Management**  
+  Redux-based architecture for consistent and predictable data flow.
+
+- 🧹 **Code Quality & Tooling**  
+  ESLint integration to maintain clean, readable, and error-free code.
+
+- 🧱 **Extensible Architecture**  
+  Easy to scale and enhance as project requirements grow.
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend Library:** React.js  
+- **Build Tool:** Vite  
+- **Programming Language:** JavaScript (ES6+)  
+- **Package Manager:** npm  
+- **State Management:** Redux  
+- **HTTP Client:** Axios  
+- **Linting:** ESLint  
+- **Configuration & Docs:** JSON, Markdown  
+
+---
+
+## 🚀 Getting Started
+
+Follow the steps below to set up the project locally.
+
+---
+
+### ✅ Prerequisites
+
+Ensure you have the following installed on your system:
+
+- Node.js (v16 or higher recommended)
+- npm (comes with Node.js)
+- Basic understanding of React.js
+
+---
+
+### 📥 Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/kunal1-01/LearnSphere_frontend
